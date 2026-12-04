@@ -1,11 +1,11 @@
 {
-  "name": "lbc-sniper",
+  "name": "lbc-sniper-render",
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "start": "node src/scan.mjs"
+    "start": "node server.mjs"
   },
   "dependencies": {
-    "leboncoin-api-search": "^1.0.0"
+    "leboncoin-api-search": "*"
   }
 }
