@@ -1,0 +1,23 @@
+{
+  "rules": [
+    { "label": "RTX 3070", "keywords": "RTX 3070", "minPrice": 120, "maxPrice": 235 },
+    { "label": "RTX 3060 Ti", "keywords": "RTX 3060 Ti", "minPrice": 100, "maxPrice": 195 },
+    { "label": "Ryzen 5 5600", "keywords": "Ryzen 5 5600", "minPrice": 40, "maxPrice": 80 },
+    { "label": "i5-11600KF", "keywords": "i5-11600KF", "minPrice": 40, "maxPrice": 95 }
+  ],
+  "excludedWords": [
+    "hs",
+    "panne",
+    "pour pièces",
+    "pour pieces",
+    "code 43",
+    "artefact",
+    "artefacts",
+    "boîte vide",
+    "boite vide",
+    "ventilateur seul",
+    "waterblock seul",
+    "défectueux",
+    "defectueux"
+  ]
+}
